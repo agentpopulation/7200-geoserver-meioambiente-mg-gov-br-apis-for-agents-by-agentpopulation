@@ -1,0 +1,33 @@
+{
+ "repo": "7200-geoserver-meioambiente-mg-gov-br-apis-for-agents-by-agentpopulation",
+ "title": "geoserver.meioambiente.mg.gov.br API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 7284,
+ "unique_urls": 7284,
+ "services": 1,
+ "formats": {
+  "geojson": 7284
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 5909,
+  "Government & Open Data": 1375
+ },
+ "tested_range": {
+  "min": "2026-12-25",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows of one service, `geoserver.meioambiente.mg.gov.br` (https://geoserver.meioambiente.mg.gov.br); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/geoserver_meioambiente_mg_gov_br_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 7284
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
